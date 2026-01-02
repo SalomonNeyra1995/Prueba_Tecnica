@@ -1,0 +1,651 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuario</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f5f5f5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .navbar {
+            background-color: #D32F2F;
+            color: white;
+            padding: 0px 20px;
+            display: flex;
+            justify-content: flex-end;
+            height: 60px;
+            position: relative;
+            z-index: 10;
+        }
+
+     
+        .hamburger-menu {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            cursor: pointer;
+            background: #3498db;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .hamburger-line {
+            width: 25px;
+            height: 3px;
+            background-color: white;
+            margin: 3px 0;
+            transition: all 0.3s ease;
+        }
+
+        .side-nav {
+            position: fixed;
+            top: 0;
+            left: -300px;
+            width: 300px;
+            height: 100%;
+            background-color: #fff;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+            transition: left 0.3s ease;
+            z-index: 100;
+            padding-top: 80px;
+        }
+
+            .side-nav.active {
+                left: 0;
+            }
+
+            .side-nav ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            .side-nav li a {
+                display: block;
+                padding: 15px 20px;
+                color: #333;
+                text-decoration: none;
+                border-bottom: 1px solid #eee;
+                transition: background 0.3s;
+            }
+
+                .side-nav li a:hover {
+                    background-color: #f5f5f5;
+                }
+
+ 
+        .main-content {
+            flex: 1;
+            padding: 20px;
+            transition: margin-left 0.3s;
+        }
+
+            .main-content.shifted {
+                margin-left: 300px;
+            }
+
+    
+        .modal-expira {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 400px;
+            max-width: 90%;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .modal-title {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #D32F2F;
+        }
+
+        .modal-message {
+            margin-bottom: 25px;
+            font-size: 1.1em;
+        }
+
+        .modal-timer {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 25px;
+            color: #D32F2F;
+        }
+
+        .modal-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .modal-btn {
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-extend {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .btn-logout {
+            background-color: #f44336;
+            color: white;
+        }
+
+        .modal-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+      
+        body.modal-open {
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+            body.modal-open .modal-expira {
+                pointer-events: auto;
+            }
+ 
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .profile-header {
+            flex: 1;
+        }
+
+        .profile-image {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 20px;
+            border: 3px solid #3498db;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #3498db;
+            margin-top: 0;
+            font-weight: normal;
+            font-size: 1.2em;
+        }
+
+        h3 {
+            color: #2c3e50;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: normal;
+            color: #555;
+            width: 25%;
+        }
+
+        td {
+            background-color: #fff;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .tag {
+            background-color: #e8f4fc;
+            color: #3498db;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #ddd;
+            margin: 30px 0;
+        }
+
+        .footer-logos {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            background-color: #f0f0f0;
+            margin-top: auto;
+        }
+
+        .footer-logo {
+            height: 40px;
+            width: auto;
+        }
+
+        .user-status {
+            display: inline-block;
+            font-size: 0.7em;
+            background-color: #4CAF50;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <!-- Modal de expiración de sesión -->
+    <div class="modal-expira" id="modalExpira">
+        <div class="modal-content">
+            <div class="modal-title">¡Sesión por expirar!</div>
+            <div class="modal-message">Tu sesión está a punto de cerrarse debido a inactividad.</div>
+            <div class="modal-timer" id="modalTimer">La sesión expirará en 30 segundos</div>
+            <div class="modal-buttons">
+                <button class="modal-btn btn-extend" id="btnExtenderSesion">Extender sesión</button>
+                <button class="modal-btn btn-logout" id="btnCerrarAhora">Cerrar sesión ahora</button>
+            </div>
+        </div>
+    </div>
+
+ 
+    <div class="hamburger-menu" id="hamburgerMenu">
+        <div class="hamburger-line"></div>
+        <div class="hamburger-line"></div>
+        <div class="hamburger-line"></div>
+    </div>
+
+ 
+    <nav class="side-nav" id="sideNav">
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Editar Perfil</a></li>
+            <li><a href="#">Configuración</a></li>
+            <li><a href="#">Cambiar Contraseña</a></li>
+            <li><a href="#">Historial</a></li>
+            <li><a href="#" id="btnCerrarSesion">Cerrar Sesión</a></li>
+        </ul>
+    </nav>
+     
+    <div class="main-content" id="mainContent">
+        <div class="navbar">
+            <div class="logo">?</div>
+        </div>
+
+        <div class="header-container">
+            <div class="header-content">
+                <img class="profile-image" src="~/Content/Imagen/usuario.jpg" alt="Foto de perfil">
+                <div class="profile-header">
+                    <h1>Perfil de usuario</h1>
+                    <h2>Mendoza Quispe, July Camila</h2>
+                    <span class="user-status">Activo</span>
+                    <p>
+                        Administrador de Recursos<br>
+                        Ort Ministro de Salud
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h3>Información básica</h3>
+        <table>
+            <tr>
+                <th>Nombre</th>
+                <th>Primer Apellido</th>
+                <th>Segundo Apellido</th>
+            </tr>
+            <tr>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+            </tr>
+            <tr>
+                <th>Tipo de Documento de Identidad</th>
+                <th>nº de Documento de Identidad</th>
+                <th>Fecha de nacimiento</th>
+            </tr>
+            <tr>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+            </tr>
+            <tr>
+                <th>Nacionalidad</th>
+                <th>Sexo</th>
+                <th>Correo electrónico principal</th>
+            </tr>
+            <tr>
+                <td> </td>
+                <td> </td>
+                <td>  </td>
+            </tr>
+            <tr>
+                <th>Correo electrónico secundario (Optional)</th>
+                <th>Teléfono Móvil</th>
+                <th>Teléfono secundario (Optional)</th>
+            </tr>
+            <tr>
+                <td></td>
+                <td> </td>
+                <td></td>
+            </tr>
+        </table>
+
+        <div class="contact-info">
+            <div class="contact-item">
+                <strong>Tipo de Contratación</strong><br>
+                CAS
+            </div>
+            <div class="contact-item">
+                <strong>Fecha de contratación</strong><br>
+                09 / 03 / 2015
+            </div>
+        </div>
+        <div class="contact-info">
+
+        </div>
+
+     
+        <div class="footer-logos">
+            <img class="footer-logo" src="~/Content/Imagen/Ministerio del peru.png" alt="Ministerio del Perú">
+            <img class="footer-logo" src="~/Content/Imagen/Planeamiento.png" alt="Planeamiento">
+        </div>
+    </div>
+
+    <script>
+        //  la ruta del servidor 
+        var VG_RUTA_SERVIDOR = VG_RUTA_SERVIDOR || '/';
+
+  
+        function getQueryParam(name) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(name);
+        }
+
+        
+        let inactivityTimer;
+        let warningTimer;
+        let countdownTimer;
+        let countdownSeconds;
+        const INACTIVITY_TIMEOUT = 20000;  //para la validacion de inactvidad por 20 segundos
+        const WARNING_TIMEOUT = 15000;  //lanza alerta en 15 segundos
+        const COUNTDOWN_SECONDS = 5; //se activa el modal 
+
+        
+        const modalExpira = document.getElementById('modalExpira');
+        const modalTimer = document.getElementById('modalTimer');
+        const btnExtenderSesion = document.getElementById('btnExtenderSesion');
+        const btnCerrarAhora = document.getElementById('btnCerrarAhora');
+
+       
+        function resetInactivityTimer() { 
+            clearTimeout(inactivityTimer);
+            clearTimeout(warningTimer);
+            clearInterval(countdownTimer);
+
+        
+            warningTimer = setTimeout(showWarningModal, WARNING_TIMEOUT);
+ 
+            inactivityTimer = setTimeout(logoutDueToInactivity, INACTIVITY_TIMEOUT);
+        }
+
+   
+        function showWarningModal() {
+        
+            document.body.classList.add('modal-open');
+
+        
+            modalExpira.style.display = 'flex';
+
+           
+            countdownSeconds = COUNTDOWN_SECONDS;
+            updateCountdown();
+
+            countdownTimer = setInterval(function () {
+                countdownSeconds--;
+                updateCountdown();
+
+                if (countdownSeconds <= 0) {
+                    clearInterval(countdownTimer);
+                }
+            }, 1000);
+        }
+
+    
+        function updateCountdown() {
+            modalTimer.textContent = `La sesión expirará en ${countdownSeconds} segundos`;
+        }
+
+        // Función para cerrar sesión por inactividad
+        function logoutDueToInactivity() {
+            // Limpiar todos los temporizadores
+            clearTimeout(inactivityTimer);
+            clearTimeout(warningTimer);
+            clearInterval(countdownTimer);
+
+            // Limpiar todos los datos de sesión
+            sessionStorage.clear();
+            localStorage.clear();
+
+            // Redirigir a la página de gestión de usuarios
+            window.location.href = VG_RUTA_SERVIDOR + 'Home/GestionUsuario';
+        }
+
+        // Función para extender la sesión
+        function extendSession() {
+            // Habilitar interacción con el fondo
+            document.body.classList.remove('modal-open');
+
+      
+            modalExpira.style.display = 'none';
+
+            // Reiniciar los temporizadores
+            resetInactivityTimer();
+ 
+            // fn_util_AjaxWM_Obj(VG_RUTA_SERVIDOR + 'Account/ExtendSession', {}, function(response) {
+            //     console.log('Sesión extendida');
+            // });
+        }
+
+        // Eventos que indican actividad del usuario
+        const activityEvents = ['mousemove', 'keydown', 'click', 'scroll', 'touchstart'];
+
+        document.addEventListener('DOMContentLoaded', function () {
+            // Iniciar el temporizador cuando la página carga
+            resetInactivityTimer();
+
+            // Configurar listeners para los eventos de actividad
+            activityEvents.forEach(eventName => {
+                document.addEventListener(eventName, resetInactivityTimer);
+            });
+
+            // Configurar botones del modal
+            btnExtenderSesion.addEventListener('click', extendSession);
+            btnCerrarAhora.addEventListener('click', logoutDueToInactivity);
+
+            // Obtener ID de persona de la URL o de sessionStorage
+            const idUsuario = getQueryParam('id') || sessionStorage.getItem('IdPersona');
+            console.log("ID de usuario:", idUsuario);
+
+            // Función para formatear teléfonos
+            function formatTelefono(numero) {
+                if (!numero) return '';
+                const soloNumeros = numero.replace(/\D/g, '');
+
+                if (soloNumeros.length === 9) {
+                    return `+51 ${soloNumeros.substring(0, 3)} ${soloNumeros.substring(3, 6)} ${soloNumeros.substring(6)}`;
+                } else if (soloNumeros.length === 10) {
+                    return `+${soloNumeros.substring(0, 2)} ${soloNumeros.substring(2, 5)} ${soloNumeros.substring(5, 8)} ${soloNumeros.substring(8)}`;
+                }
+                return numero;
+            }
+
+            // Hacer petición para obtener los datos de la persona
+            fn_util_AjaxWM_Obj(VG_RUTA_SERVIDOR + 'Home/ObtenerDatosPersona', { idPersona: idUsuario }, function (response) {
+                if (response && response.success) {
+                    // Actualizar el encabezado del perfil
+                    document.querySelector('.profile-header h2').textContent =
+                        `${response.primerApellido} ${response.segundoApellido}, ${response.nombre}`;
+
+                    // Actualizar estado
+                    const estadoElement = document.querySelector('.user-status');
+                    estadoElement.textContent = response.estado;
+                    estadoElement.style.backgroundColor = response.estado === 'Activo' ? '#4CAF50' : '#F44336';
+
+                    // Rellenar la tabla con los datos
+                    const tabla = document.querySelector('table');
+
+                    // Información básica
+                    tabla.rows[1].cells[0].textContent = response.nombre;
+                    tabla.rows[1].cells[1].textContent = response.primerApellido;
+                    tabla.rows[1].cells[2].textContent = response.segundoApellido;
+
+                    // Documento de identidad
+                    tabla.rows[3].cells[0].textContent = response.tipoDocumento;
+                    tabla.rows[3].cells[1].textContent = response.numeroDocumento;
+                    tabla.rows[3].cells[2].textContent = response.fechaNacimiento;
+
+                    // Datos personales
+                    tabla.rows[5].cells[0].textContent = response.nacionalidad;
+                    tabla.rows[5].cells[1].textContent = response.sexo;
+                    tabla.rows[5].cells[2].textContent = response.emailPrincipal;
+
+                    // Contacto
+                    tabla.rows[7].cells[0].textContent = response.emailSecundario || '';
+                    tabla.rows[7].cells[1].textContent = formatTelefono(response.telefonoMovil);
+                    tabla.rows[7].cells[2].textContent = formatTelefono(response.telefonoSecundario) || '';
+
+                    console.log('Datos del perfil cargados correctamente');
+                } else {
+                    console.error('Error al cargar datos del perfil:', response?.message || 'Respuesta inválida');
+                    alert(response?.message || 'Error al cargar los datos del perfil.');
+                }
+            });
+
+            // Control del menú hamburguesa izquierdo
+            const hamburgerMenu = document.getElementById('hamburgerMenu');
+            const sideNav = document.getElementById('sideNav');
+            const mainContent = document.getElementById('mainContent');
+
+            hamburgerMenu.addEventListener('click', function () {
+                sideNav.classList.toggle('active');
+                mainContent.classList.toggle('shifted');
+
+                const lines = document.querySelectorAll('.hamburger-line');
+                if (sideNav.classList.contains('active')) {
+                    lines[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                    lines[1].style.opacity = '0';
+                    lines[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+                } else {
+                    lines[0].style.transform = 'rotate(0) translate(0)';
+                    lines[1].style.opacity = '1';
+                    lines[2].style.transform = 'rotate(0) translate(0)';
+                }
+            });
+
+            // Función para cerrar sesión
+            document.getElementById('btnCerrarSesion').addEventListener('click', function (e) {
+                e.preventDefault();
+
+                // Limpiar todos los temporizadores
+                clearTimeout(inactivityTimer);
+                clearTimeout(warningTimer);
+                clearInterval(countdownTimer);
+
+                // Limpiar todos los datos de sesión
+                sessionStorage.clear();
+                localStorage.clear();
+
+                // Opcional: Hacer llamada AJAX para cerrar sesión en el servidor
+                fn_util_AjaxWM_Obj(VG_RUTA_SERVIDOR + 'Account/Logout', {}, function (response) {
+                    // Redirigir independientemente de la respuesta del servidor
+                    window.location.href = VG_RUTA_SERVIDOR + 'Home/ActivacionCuenta';
+                }, function (error) {
+                    // En caso de error, redirigir de todas formas
+                    window.location.href = VG_RUTA_SERVIDOR + 'Home/ActivacionCuenta';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

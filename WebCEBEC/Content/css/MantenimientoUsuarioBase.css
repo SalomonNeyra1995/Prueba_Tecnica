@@ -1,0 +1,843 @@
+﻿/*
+@import url("http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&lang=en");
+*/
+
+
+body {
+    font-family: "open sans", Helvetica, Arial, sans-serif;
+ 
+    background-color: #FFFFFF;
+    font-size: 12px;
+    color: #676a6c;
+    margin: 0 auto;
+    /*background-image: url("../img/cuzco.jpg");
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  background-size: cover;*/
+}
+
+#dvLineaSuperior {
+    background-color: #FC8104;
+    height: 3px;
+}
+
+
+
+/* ********************** 
+** Cabecera
+*************************/
+#dvCabeceraCont {
+    height: 60px;
+    background-color: #F9F9F9;
+    border-bottom: 1px solid #E4E5E7;
+}
+
+    #dvCabeceraCont .cssCabBtnMenu {
+        background-color: #FC8104;
+        height: 60px;
+        width: 60px;
+        float: left;
+        cursor: pointer;
+    }
+
+        #dvCabeceraCont .cssCabBtnMenu img {
+            padding: 20px;
+        }
+
+    #dvCabeceraCont .cssCabTitulo {
+        float: left;
+        padding: 8px 18px;
+    }
+
+        #dvCabeceraCont .cssCabTitulo .titulo {
+            font-family: "open sans light";
+            color: #FC8104;
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        #dvCabeceraCont .cssCabTitulo .subtitulo {
+            font-size: 12px;
+            margin-top: -3px;
+        }
+
+    #dvCabeceraCont .cssCabSalir {
+        float: right;
+        padding: 15px 5px;
+    }
+/* * */
+
+
+/* ********************** 
+** Cerrar
+*************************/
+#dvCerrar {
+    padding: 4px 8px;
+    float: right;
+    color: #FFF;
+    font-weight: 600;
+    font-size: 11px;
+    background-color: #BF2420;
+    border: 1px solid #FFF;
+    cursor: pointer;
+    -webkit-border-radius: 4px 4px 4px 4px;
+    -moz-border-radius: 4px 4px 4px 4px;
+    border-radius: 4px 4px 4px 4px;
+}
+/* * */
+
+
+/* ********************** 
+** Menu contenedor
+*************************/
+#dvMenuLatCont {
+    width: 200px;
+    height: 100%;
+    background-color: #F9F9F9;
+    margin-bottom: -53px;
+    position: fixed;
+    z-index: 996;
+    -webkit-box-shadow: 4px 1px 5px -4px rgba(0,0,0,0.75);
+    -moz-box-shadow: 4px 1px 5px -4px rgba(0,0,0,0.75);
+    box-shadow: 4px 1px 5px -4px rgba(0,0,0,0.75);
+}
+
+#dvDatosUsuario {
+    text-align: center;
+    padding: 22px 0;
+    background-color: #FFF;
+}
+
+#dvNombreUsuario {
+    font-family: "open sans bold";
+    font-size: 12px;
+    color: #333;
+    line-height: 15px;
+    text-indent: 1px;
+    text-align: center;
+}
+
+#dvMenuCont {
+    border: 0px solid green;
+    background-color: #F9F9F9;
+}
+
+#dvCredinkaPM {
+    position: fixed;
+    width: 200px;
+    text-align: center;
+    background-color: #FFF;
+    border-top: 1px solid #E4E5E7;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    bottom: 0;
+}
+/* * */
+
+
+/* ********************** 
+** Menu Vertical
+*************************/
+ul,
+ul ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cssMenu {
+    border-top: 1px solid #E4E5E7;
+    width: 199px;
+    height: auto;
+}
+
+    .cssMenu > li > a {
+        background-color: #F9F9F9;
+        color: #333;
+        font-size: 11px;
+        border-bottom: 1px solid #E4E5E7;
+        width: 100%;
+        height: 3.15em;
+        line-height: 3.15em;
+        text-indent: 2.0em;
+        display: block;
+        position: relative;
+        text-decoration: none;
+    }
+
+    .cssMenu ul li a {
+        background: #fff;
+        border-bottom: 1px solid #efeff0;
+        width: 100%;
+        height: 2.75em;
+        line-height: 2.75em;
+        text-indent: 2.75em;
+        display: block;
+        position: relative;
+        font-size: 0.923em;
+        color: #333;
+        text-decoration: none;
+    }
+
+    .cssMenu ul li:last-child a {
+        border-bottom: 1px solid #E4E5E7;
+    }
+
+    .cssMenu li ul {
+        border-right: 2px solid #FC8104;
+    }
+
+    .cssMenu > li > a:hover,
+    .cssMenu > li > a.active {
+        color: #FC8104;
+    }
+
+    .cssMenu > li > a.active {
+        border-bottom: 1px solid #E4E5E7;
+    }
+
+    .cssMenu ul li a:hover,
+    .cssMenu ul li a.active {
+        color: #FC8104;
+    }
+
+    .cssMenu ul li a.active {
+        border-bottom: 1px solid #E4E5E7;
+    }
+/* * */
+
+
+/* ********************** 
+** Cuerpo
+*************************/
+#dvContenedorMedio {
+    width: 100%;
+    position: fixed;
+}
+
+#dvCuerpoCont {
+    float: left;
+    margin-left: 200px;
+    padding: 10px;
+    overflow-y: auto;
+    text-align: center;
+}
+
+.cssBox {
+    width: 500px;
+    margin: auto;
+    padding: 10px 0;
+}
+
+    .cssBox .titulo {
+        font-family: "open sans bold";
+        color: #59606C;
+        background-color: #EEEEEE;
+        height: 2.3em;
+        line-height: 2.3em;
+        text-align: left;
+        padding: 0 8px;
+    }
+
+        .cssBox .titulo .right, .cssBoxAct .titulo .right, .cssBoxSemAct .titulo .right {
+            float: right;
+        }
+
+    .cssBox .cuerpo, .cssBoxAct .cuerpo, .cssBoxSemAct .cuerpo {
+        color: #333;
+        background-color: #FFF;
+        border: 1px solid #EEE;
+        padding: 10px;
+    }
+
+.cssBoxAct {
+    width: 500px;
+    margin: auto;
+    padding: 10px 0;
+}
+
+    .cssBoxAct .titulo {
+        font-family: "open sans bold";
+        color: #FFF;
+        background-color: #FC9936;
+        height: 2.3em;
+        line-height: 2.3em;
+        text-align: left;
+        padding: 0 8px;
+    }
+
+
+.cssBoxSemAct {
+    width: 500px;
+    margin: auto;
+    padding: 10px 0;
+}
+
+    .cssBoxSemAct .titulo {
+        font-family: "open sans bold";
+        color: #FC9936;
+        background-color: #FFF2E6;
+        height: 2.3em;
+        line-height: 2.3em;
+        text-align: left;
+        padding: 0 8px;
+    }
+
+.cssDataTable {
+    margin: 10px 10px;
+}
+/* * */
+
+.noselect {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: -moz-none;
+}
+
+/* ********************** 
+** Comun
+*************************/
+.cssFloatRight {
+    float: right;
+}
+
+.cssFloatLeft {
+    float: left;
+}
+
+.cssAlignRight {
+    text-align: right;
+}
+
+.cssAlignLeft {
+    text-align: left;
+}
+
+.cssAlignCenter {
+    text-align: center;
+}
+
+.cssPaddingTop {
+    padding-top: 10px;
+}
+
+.cssPaddingBottom {
+    padding-bottom: 10px;
+}
+
+.cssSelect {
+    cursor: pointer;
+    cursor: hand;
+}
+/* * */
+
+
+/* ********************** 
+** FORMULARIO
+*************************/
+.css-txt-oblg {
+    color: red;
+    padding: 0 5px;
+    font-size: 11px;
+    font-family: "open sans bold";
+}
+
+.css_form_obs {
+    color: #BBB;
+    font-size: 10px;
+    padding: 0 5px;
+}
+/* * */
+
+/* ********************** 
+** FORM => Boton
+*************************/
+.css-boton {
+    margin: 0 2px;
+    border: none;
+    cursor: pointer;
+    -webkit-border-radius: 4px 4px 4px 4px;
+    -moz-border-radius: 4px 4px 4px 4px;
+    border-radius: 4px 4px 4px 4px;
+}
+
+.css-boton-xs {
+    font-size: 11px;
+    padding: 4px 8px;
+}
+
+.css-boton-md {
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+.css-boton-mx {
+    font-size: 14px;
+    padding: 8px 14px;
+    font-family: "open sans bold";
+}
+
+.css-boton-naranja {
+    background-color: #FC9936;
+    color: #FFF;
+    border: 1px solid #FC9936;
+}
+
+    .css-boton-naranja:hover {
+        border: 1px solid #FC8104;
+        background-color: #FC8104;
+    }
+
+.css-boton-blanco {
+    background-color: #FFF;
+    color: #333;
+    border: 1px solid #DDD;
+}
+
+    .css-boton-blanco:hover {
+        border: 1px solid #DDD;
+        background-color: #E1E1E1;
+        color: #333;
+    }
+
+.css-boton-verde {
+    background-color: #5CB85C;
+    color: #FFF;
+    border: 1px solid #5CB85C;
+}
+
+    .css-boton-verde:hover {
+        border: 1px solid #47A347;
+        background-color: #47A347;
+    }
+
+.css-boton-rojo {
+    background-color: #D9534F;
+    color: #FFF;
+    border: 1px solid #D9534F;
+}
+
+    .css-boton-rojo:hover {
+        border: 1px solid #CE312D;
+        background-color: #CE312D;
+    }
+/* * */
+
+
+/* ********************** 
+** FORM => Input
+*************************/
+.css-input {
+    width: 96%;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    padding: 3px 5px;
+    font-family: "open sans";
+    font-size: 11px;
+    outline: 0;
+    margin-top: 2px;
+}
+/* * */
+.css-input-read {
+    border-style: solid;
+    border-width: 0px 0px 1px 0px;
+    border-color: #CCC;
+    background-color: #fff !important;
+}
+
+.css-input-select-read {
+    border-style: solid;
+    border-width: 0px 0px 1px 0px;
+    border-color: #CCC;
+    background-color: #fff !important;
+    padding-right: 10px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    text-indent: 1px;
+    text-overflow: '';
+}
+
+select.css-input-select-read::-ms-expand {
+    display: none;
+}
+/* * */
+.css-input-select {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    padding: 2px 3px;
+    font-family: "open sans";
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+@media screen and (max-width: 662px) {
+    .css-input-select {
+        width: 98% !important;
+    }
+
+    .css-input {
+        width: 95% !important;
+    }
+}
+
+.css-input-radio {
+}
+
+.css-lbl-radio {
+    font-family: "open sans";
+    font-size: 11px;
+}
+
+.css-input-calendar {
+    background: url(../images/ico-cal.png) no-repeat;
+    padding-right: 22px;
+    background-position: right;
+}
+
+.css-input-calendar-des {
+    background: url(../images/ico-cal-des.png) no-repeat;
+    padding-right: 22px;
+    background-position: right;
+}
+/* * */
+
+
+/* ********************** 
+** FORM => Input
+*************************/
+.css-input[readonly], .css-input[disabled], .css-input-select[readonly], .css-input-select[disabled], .css-input-radio[readonly], .css-input-radio[disabled] {
+    background-color: #EEE;
+}
+
+.css-input[required], .css-input-select[required], .css-input-radio[required] {
+    background-color: #FCECE2;
+}
+/* * */
+
+
+/* ********************** 
+** FORM => Objects
+*************************/
+fieldset {
+    margin: 0px 0px 10px 0px;
+    border: 1px solid #DDD;
+    padding: 0px 10px 10px 10px;
+}
+
+legend {
+    padding: 5px;
+    border: 0;
+    width: auto;
+    font-size: 12px;
+    color: #666;
+    font-family: "open sans bold";
+    margin-bottom: 0px;
+}
+/* * */
+
+
+/* ********************** 
+** FORM => Grid
+*************************/
+.css-div-form {
+    margin-top: 5px;
+    display: inline-table;
+}
+
+    .css-div-form label {
+        font-family: "open sans bold";
+        font-size: 11px;
+        color: #676a6c;
+    }
+
+.css-div-form-1 {
+    width: 16.4%;
+}
+
+.css-div-form-2 {
+    width: 32.8%;
+}
+
+.css-div-form-3 {
+    width: 49.2%;
+}
+
+    .css-div-form-3 .css-input-20p {
+        width: 20%;
+    }
+
+    .css-div-form-3 .css-input-60p {
+        width: 60%;
+    }
+
+    .css-div-form-3 .css-input-80p {
+        width: 80%;
+    }
+
+.css-div-form-4 {
+    width: 65.6%;
+}
+
+    .css-div-form-4 .css-input-20p {
+        width: 20%;
+    }
+
+    .css-div-form-4 .css-input-60p {
+        width: 60%;
+    }
+
+    .css-div-form-4 .css-input-80p {
+        width: 80%;
+    }
+
+.css-div-form-5 {
+    width: 82%;
+}
+
+    .css-div-form-5 .css-input-20p {
+        width: 20%;
+    }
+
+    .css-div-form-5 .css-input-60p {
+        width: 60%;
+    }
+
+    .css-div-form-5 .css-input-80p {
+        width: 80%;
+    }
+
+.css-div-form-6 {
+    width: 100%;
+}
+
+    .css-div-form-6 .css-input-20p {
+        width: 20%;
+    }
+
+    .css-div-form-6 .css-input-60p {
+        width: 60%;
+    }
+
+    .css-div-form-6 .css-input-80p {
+        width: 80%;
+    }
+/* * */
+@media screen and (max-width: 662px) {
+    .css-div-form-1 {
+        width: 100%;
+    }
+
+    .css-div-form-2 {
+        width: 100%;
+    }
+
+    .css-div-form-3 {
+        width: 100%;
+    }
+
+    .css-div-form-5 {
+        width: 100%;
+    }
+
+    .css-div-form-4 {
+        width: 100%;
+    }
+}
+
+
+/* ********************** 
+** PIE
+*************************/
+#dvPie {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    color: #FFF;
+    font-size: 11px;
+    background-color: #FC8104;
+    z-index: 995;
+    -webkit-box-shadow: 0px -1px 2px 0px rgba(181,145,102,1);
+    -moz-box-shadow: 0px -1px 2px 0px rgba(181,145,102,1);
+    box-shadow: 0px -1px 2px 0px rgba(181,145,102,1);
+}
+
+    #dvPie .copy {
+        display: flex;
+        float: left;
+        padding-top: 5px;
+        padding-left: 5px;
+    }
+
+        #dvPie .copy .titulo {
+            font-family: "open sans bold";
+            padding-right: 4px;
+        }
+
+    #dvPie .info {
+        display: flex;
+        float: right;
+        padding-top: 5px;
+    }
+/* * */
+
+
+/* ********************** 
+** PLACEHOLDER - INPUT
+*************************/
+::-webkit-input-placeholder {
+    color: #C2C2C2;
+    font-size: 12px;
+}
+
+::-moz-placeholder {
+    color: #C2C2C2;
+    font-size: 12px;
+}
+
+:-ms-input-placeholder {
+    color: #C2C2C2;
+    font-size: 12px;
+}
+/* * */
+
+
+/* ********************** 
+** BLOQUEO
+*************************/
+#dvBloqueo {
+    background-color: rgba(250,250,250,0.9);
+    z-index: 9998;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+#dvBloqueoCont {
+    z-index: 9999;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    display: none;
+    width: 100px;
+    font-size: 11px;
+    background-color: #FFF;
+    color: #666;
+    text-align: center;
+    padding: 10px;
+    margin-top: -120px;
+    margin-left: -50px;
+    -webkit-border-radius: 10px 10px 10px 10px;
+    -moz-border-radius: 10px 10px 10px 10px;
+    border-radius: 10px 10px 10px 10px;
+    -webkit-box-shadow: 0px 0px 10px -2px #BBBBBB;
+    -moz-box-shadow: 0px 0px 10px -2px #BBBBBB;
+    box-shadow: 0px 0px 10px -2px #BBBBBB;
+}
+
+#dvModBloqueo {
+    width: 100%;
+    height: 100%;
+    z-index: 900;
+    background-color: rgba(255,255,255,0.93);
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    display: none;
+}
+/* * */
+
+
+/* ********************** 
+** ALERT
+*************************/
+.css-alert-contenedor {
+    width: 100%;
+    position: fixed;
+    left: 0px;
+    bottom: 18px;
+    z-index: 9999;
+}
+
+.css-alert {
+    margin: 10px 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+    .css-alert .close {
+        text-decoration: none !important;
+        font-size: 16px !important;
+        line-height: 1.2;
+        float: right;
+        font-weight: 700;
+        color: #000;
+        text-shadow: 0 1px 0 #fff;
+        filter: alpha(opacity=20);
+        opacity: .2;
+    }
+
+.css-alert-warning {
+    color: #8a6d3b;
+    background-color: #fcf8e3;
+    border-color: #faebcc;
+}
+
+.css-alert-error {
+    color: #a94442;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+}
+
+.css-alert-success {
+    color: #3c763d;
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+
+.css-alert-info {
+    color: #31708f;
+    background-color: #d9edf7;
+    border-color: #bce8f1;
+}
+
+.texto-naranja {
+    color: #FC9936;
+    text-align: center;
+    font-weight: bold;
+}
+
+.texto-verde {
+    color: #5CB85C;
+    text-align: center;
+    font-weight: bold;
+}
+
+.texto-rojo {
+    color: #D9534F;
+    text-align: center;
+    font-weight: bold;
+}
+/* css-boton-naranja */
+
+.custom-combobox {
+    position: relative;
+    display: inline-block;
+}
+
+.custom-combobox-toggle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin-left: -1px;
+    padding: 0;
+}
+
+.custom-combobox-input {
+    margin: 0;
+    padding: 5px 10px;
+}

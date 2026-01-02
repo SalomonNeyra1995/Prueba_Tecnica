@@ -1,0 +1,293 @@
+﻿@{
+    ViewBag.Title = "GestionUsuario";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f5f5f5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .navbar {
+            background-color: #D32F2F;
+            color: white;
+            padding: 5px 20px;
+            display: flex;
+            justify-content: flex-end;
+            height: 60px;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .content {
+            padding: 20px 30px;
+            text-align: center;
+            width: 400px;
+            margin: 20px auto;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .login-title {
+            color: #000;
+            font-size: 20px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .id-type-selector {
+            display: flex;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .id-type-option {
+            flex: 1;
+            padding: 8px;
+            text-align: center;
+            cursor: pointer;
+            background-color: #f9f9f9;
+            font-size: 14px;
+        }
+
+            .id-type-option.active {
+                background-color: #0a37dd;
+                color: white;
+            }
+
+        .login-btn {
+            background-color: #0a37dd;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 15px auto;
+            display: block;
+            width: 100%;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+
+            .login-btn:hover {
+                background-color: #092cb7;
+            }
+
+        .forgot-password {
+            text-align: center;
+            margin-top: 5px;
+            color: #555;
+            font-size: 13px;
+        }
+
+        .support-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 15px;
+            gap: 8px;
+        }
+
+        .support-icon {
+            width: 16px;
+            height: 16px;
+        }
+
+        .support-text {
+            color: #777;
+            font-size: 13px;
+        }
+
+        .footer-logos {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            background-color: #f0f0f0;
+            margin-top: auto;
+        }
+
+        .footer-logo {
+            height: 40px;
+            width: auto;
+        }
+
+        .header-image {
+            display: block;
+            width: 60px;
+            height: auto;
+            margin: 0 auto 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">?</div>
+    </div>
+
+    <div class="content">
+        <img class="header-image" src="~/Content/Imagen/ActivacionUsuario.png" alt="Imagen de activación">
+
+        <div class="login-title">Inicio de Sesión</div>
+
+        <div class="id-type-selector">
+            <div class="id-type-option active">DNI</div>
+            <div class="id-type-option">CE</div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label">Usuario</label>
+            <input type="text" id="usuario" class="form-input" placeholder="Ingresar usuario">
+        </div>
+
+        <div class="form-group">
+            <label class="form-label">Contraseña</label>
+            <input type="password" id="clave" class="form-input" placeholder="Ingresar contraseña">
+        </div>
+
+        <div class="forgot-password">
+            <a href="#">¿Olvidó su contraseña?</a>
+        </div>
+
+        <button onclick="login()" class="btn login-btn">Ingresar</button>
+
+        <div id="mensaje" class="mt-3"></div>
+
+        <div class="support-container">
+            <img class="support-icon" src="~/Content/Imagen/Callcenter.png" alt="Call Center">
+            <span class="support-text">¿Necesita ayuda? Contacte con el área de soporte.</span>
+        </div>
+    </div>
+
+    
+    <div class="footer-logos">
+        <img class="footer-logo" src="~/Content/Imagen/Ministerio del peru.png" alt="Ministerio del Perú">
+        <img class="footer-logo" src="~/Content/Imagen/Planeamiento.png" alt="Planeamiento">
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          
+            const idUsuario = sessionStorage.getItem('IdUsuario');
+
+
+          
+            console.log("ID de usuario:", idUsuario);
+
+           
+        });
+        var VG_RUTA_SERVIDOR = '/';
+   
+        document.querySelectorAll('.id-type-option').forEach(option => {
+            option.addEventListener('click', function () {
+                document.querySelectorAll('.id-type-option').forEach(opt => {
+                    opt.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+        function login() {
+            const usuario = document.getElementById("usuario").value.trim();
+            const clave = document.getElementById("clave").value.trim();
+            const mensaje = document.getElementById("mensaje");
+
+            mensaje.innerHTML = "";
+
+            if (!usuario || !clave) {
+                mensaje.innerHTML = "Por favor, ingresa usuario y contraseña.";
+                return;
+            }
+
+            const sParam = {
+                Usuario: usuario,
+                Clave: clave
+            };
+
+            console.log("Datos enviados al servidor:", sParam);
+
+            fn_util_AjaxWM_Obj(VG_RUTA_SERVIDOR + 'Home/ValidacionLogin', sParam, function (result) {
+                console.log("===== RESPUESTA DEL SERVIDOR =====");
+                console.log("Respuesta completa:", result);
+
+                if (result) {
+                    console.log("Resultado:", result.resultado);
+                    console.log("Mensaje:", result.mensaje);
+                    console.log("idUsuario:", result.idUsuario);
+                    console.log("Cuenta bloqueada:", result.cuentaBloqueada);
+
+                    if (result.resultado === 1) {
+                        if (result.idUsuario) {
+                            console.log("Login exitoso. ID Usuario:", result.idUsuario);
+                            sessionStorage.setItem('IdUsuario', result.idUsuario);
+
+                  
+                            console.log("SessionStorage verificado:", sessionStorage.getItem('IdUsuario'));
+
+                            window.location.href = VG_RUTA_SERVIDOR + 'Home/PerfilUsuario?id=' + encodeURIComponent(result.idUsuario);
+                        } else {
+                            console.error("Error: Login exitoso pero idUsuario está vacío");
+                            mensaje.innerHTML = "Error en el sistema. Contacte al administrador.";
+                        }
+                    } else {
+                        console.error("Error en login:", result.mensaje);
+
+                  
+                        if (result.cuentaBloqueada) {
+                            console.warn("Cuenta bloqueada. Redirigiendo...");
+                            window.location.href = VG_RUTA_SERVIDOR + 'Home/CuentaBloqueada';
+                        } else {
+                            mensaje.innerHTML = result.mensaje || "Usuario o contraseña incorrectos.";
+                        }
+                    }
+                } else {
+                    console.error("Error: No se recibió respuesta del servidor");
+                    mensaje.innerHTML = "Error al conectar con el servidor. Intente nuevamente.";
+                }
+            });
+        }
+       
+    </script>
+</body> 
+</html>

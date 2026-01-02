@@ -1,0 +1,295 @@
+﻿/*ul.ui-widget-header {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #c0c0c0;
+    -moz-border-radius: 0px;
+    -webkit-border-radius: 0px;
+    border-radius: 0px;
+}
+
+.ui-tabs-nav .ui-state-default {
+    background: transparent;
+    border: none;
+}
+
+.ui-tabs-nav .ui-state-active {
+    background: transparent url(../images/uiTabsArrow.png) no-repeat bottom center;
+    border: none;
+}
+
+.ui-tabs-nav .ui-state-default a {
+    color: #666;
+}
+
+.ui-tabs-nav .ui-state-active a {
+    color: #FC9936;
+    font-weight: bold;
+}*/
+.btn_edit {
+    background: url('../imagenes/icon-edit.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.btn_delete {
+    background: url('../imagenes/icon-delete.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.btn_personas {
+    background: url('../imagenes/icon-group.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.btn_ban {
+    background: url('../imagenes/icon-ban-16.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    vertical-align: middle;
+    cursor: auto;
+}
+
+.btn_config {
+    background: url('../imagenes/icons8-config-16.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.btn_ver {
+    background: url('../imagenes/icon-ver.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.fieldset_rojo {
+    border: 1px solid red;
+    -moz-border-radius: 8px;
+    -webkit-border-radius: 8px;
+    border-radius: 8px;
+}
+
+.fieldset_negro {
+    border: 1px solid black;
+    -moz-border-radius: 8px;
+    -webkit-border-radius: 8px;
+    border-radius: 8px;
+    margin: auto;
+}
+
+.fieldset_gris {
+    border: 1px solid;
+    -moz-border-radius: 8px;
+    -webkit-border-radius: 8px;
+    border-radius: 8px;
+    border-color: #BFC9CA;
+    margin: auto;
+}
+
+.fieldset_naranja {
+    border: 1px solid;
+    -moz-border-radius: 8px;
+    -webkit-border-radius: 8px;
+    border-radius: 8px;
+    border-color: #EB984E;
+}
+
+.css-div-form-10 {
+    width: 12%;
+    min-width: 150px;
+}
+
+.css-div-form-70 {
+    width: 67.5%;
+}
+
+.css-div-form-25 {
+    width: 25%;
+    min-width: 200px;
+}
+
+.css-div-form-50 {
+    width: 50%;
+}
+
+.css-boton[disabled] {
+    background-color: #9F9F9F;
+    border: 1px solid #9F9F9F;
+}
+
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    border-bottom: 1px dotted #ccc;
+    color: #006080;
+}
+
+    .tooltip .tooltiptext {
+        visibility: hidden;
+        position: absolute;
+        width: 120px;
+        background-color: #DED0D0;
+        color: #fff;
+        text-align: center;
+        padding: 5px 0;
+        border-radius: 6px;
+        z-index: 1;
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+
+    .tooltip:hover .tooltiptext {
+        visibility: visible;
+        opacity: 1;
+    }
+
+.tooltip-right {
+    top: 0;
+    left: 103%;
+}
+
+    .tooltip-right::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        right: 100%;
+        margin-top: -5px;
+        border-width: 5px;
+        border-style: solid;
+        border-color: transparent #555 transparent transparent;
+    }
+
+.tooltip-bottom {
+    top: 135%;
+    left: 50%;
+    margin-left: -60px;
+}
+
+    .tooltip-bottom::after {
+        content: "";
+        position: absolute;
+        bottom: 100%;
+        left: 50%;
+        margin-left: -5px;
+        border-width: 5px;
+        border-style: solid;
+        border-color: transparent transparent #555 transparent;
+    }
+
+.tooltip-top {
+    bottom: 125%;
+    left: 50%;
+    margin-left: -60px;
+}
+
+    .tooltip-top::after {
+        content: "";
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        margin-left: -5px;
+        border-width: 5px;
+        border-style: solid;
+        border-color: #555 transparent transparent transparent;
+    }
+
+.tooltip-left {
+    top: -5px;
+    bottom: auto;
+    right: 128%;
+}
+
+    .tooltip-left::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 100%;
+        margin-top: -5px;
+        border-width: 5px;
+        border-style: solid;
+        border-color: transparent transparent transparent #555;
+    }
+
+.div_flujo {
+    /* border: 0.5px solid;
+    border-color: #D1AFAF;*/
+    /*background-color: #DED0D0;*/
+    margin: 3px 3px 3px 3px;
+    padding: 2px 2px 2px 2px;
+    display: inline-table;
+    height: 30px;
+    width: 180px;
+}
+
+.btn_service_ok_ena {
+    background: url('../imagenes/service-ok-ena.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    vertical-align: text-top;
+    cursor: pointer;
+    height: 30px;
+    width: 180px;
+    text-align: left;
+    border: 0px;
+}
+
+.btn_service_ok {
+    background: url('../imagenes/service-ok.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    vertical-align: text-top;
+    cursor: pointer;
+    height: 30px;
+    width: 180px;
+    text-align: left;
+    border: 0px;
+}
+
+.btn_service_error {
+    background: url('../imagenes/service-error.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    vertical-align: text-top;
+    cursor: pointer;
+    height: 30px;
+    width: 180px;
+    text-align: left;
+    border: 0px;
+}
+
+.btn_service_ena {
+    background: url('../imagenes/servici-ena.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    vertical-align: text-top;
+    cursor: pointer;
+    height: 30px;
+    width: 180px;
+    text-align: left;
+    border: 0px;
+}
+
+.btn_service_opt {
+    background: url('../imagenes/service_opt.png') no-repeat scroll left top transparent;
+    display: inline-block;
+    vertical-align: text-top;
+    cursor: pointer;
+    height: 30px;
+    width: 180px;
+    text-align: left;
+    border: 0px;
+}

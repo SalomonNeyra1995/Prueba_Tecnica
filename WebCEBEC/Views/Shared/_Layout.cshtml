@@ -1,0 +1,282 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link href="~/Scripts/css/credinka-base.css" rel="stylesheet" />
+    <link href="~/Scripts/css/jquery.dataTables.css" rel="stylesheet" />
+    <link href="~/Scripts/css/jquery-ui.css" rel="stylesheet" />
+    <link href="~/Content/css/cssUtilitario.css" rel="stylesheet" />
+
+    <!-- Script -->
+
+    <script src="~/Scripts/js/jquery-2.1.1.js"></script>
+    <script src="~/Scripts/js/jquery-ui.js"></script>
+    <script src="~/Scripts/js/jquery.mask.js"></script>
+    <script src="~/Scripts/js/jquery.number.js"></script>
+    <script src="~/Scripts/js/jsBase.js" charset="UTF-8"></script>
+
+
+    <script src="~/Scripts/jquery.dataTables.js"></script>
+    <script src="~/Scripts/jsAjax.js"></script>
+    <script src="~/Scripts/jquery.signalR-2.4.1.min.js"></script>
+    <script src="~/Scripts/js/hubs.js"></script>
+    <script src="~/Scripts/jquery.session.js"></script>
+
+    <link href="~/Scripts/jqChosen/css/jquery.chosen.css" rel="stylesheet" />
+    <script src="~/Scripts/jqChosen/js/jquery.chosen.js" type="text/javascript"></script>
+
+
+
+    <script type="text/javascript">
+
+         var VG_RUTA_SERVIDOR = "@Url.Content("~")";
+
+        var VG_RUTA = "@ViewBag.vRuta";
+        var sColorBotonNaranja = "#FC9936";
+    var sColorBotonRojo = "#D9534F";
+
+    </script>
+
+
+    <style>
+        .estado {
+            display: inline;
+            padding: .2em .5em .3em;
+            font-size: 80%;
+            /* font-weight: bold;*/
+            line-height: 1;
+            color: #ffffff;
+            text-align: center;
+            white-space: nowrap;
+            vertical-align: baseline;
+            border-radius: .25em;
+        }
+
+        .anulado {
+            background-color: #777777 !important;
+            color: #ffffff !important;
+            text-align: center;
+            padding: .2em .5em .3em;
+        }
+
+        .registrado {
+            background-color: #428bca !important;
+            color: #ffffff !important;
+            text-align: center;
+            padding: .2em .5em .3em;
+        }
+
+        .aprobado {
+            background-color: #5cb85c !important;
+            color: #ffffff !important;
+            text-align: center;
+            padding: .2em .5em .3em;
+        }
+
+        .label-info {
+            background-color: #5bc0de !important;
+            color: #ffffff !important;
+            text-align: center;
+            padding: .2em .5em .3em;
+        }
+
+        .solicitado {
+            background-color: #f0ad4e !important;
+            color: #ffffff !important;
+            text-align: center;
+            padding: .2em .5em .3em;
+        }
+
+        .eliminado {
+            background-color: #d9534f !important;
+            color: #ffffff !important;
+            text-align: center;
+            padding: .2em .5em .3em;
+        }
+
+        .disabledDiv {
+            pointer-events: none;
+            opacity: 0.8;
+            padding: .2em .5em .3em;
+        }
+
+        .btnGrabar {
+            background-color: #5CB85C !important;
+            color: white;
+            border: #5CB85C !important;
+            padding: .2em .5em .3em;
+        }
+
+        .btnCerrar {
+            background-color: #d9534f !important;
+            color: white;
+            border: #d9534f !important;
+        }
+
+        .selected {
+            background-color: #fbe2b1 !important;
+            border-color: #faebcc !important;
+        }
+
+        .selectedCol {
+            background-color: #fbe2b1 !important;
+            border-color: #faebcc !important;
+            font-weight: bold;
+        }
+
+        .btnDefault {
+            background-color: #17a2b8 !important;
+            color: #fff;
+            border: #17a2b8 !important;
+            padding: 4px 8px;
+            margin: 0 2px;
+            cursor: pointer;
+            margin-top: 3px;
+        }
+
+        .btn-excel {
+            border: 1px solid #1E7145;
+            width: auto;
+            height: 20px;
+            margin-top: 3px;
+            text-align: center;
+            color: #1E7145;
+            font-size: 0.8em;
+            font-family: Arial,Helvetica,sans-serif;
+            font-weight: bold;
+            padding: 0px 5px 0px 5px;
+            position: relative;
+            background-color: white;
+            line-height: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container body-content">
+        @RenderBody()
+        <hr />
+        @*<footer>
+                <p>&copy; @DateTime.Now.Year - Mi aplicación ASP.NET</p>
+            </footer>*@
+    </div>
+
+    @*@Scripts.Render("~/bundles/jquery")*@
+    @*@Scripts.Render("~/bundles/bootstrap")*@
+    @*@RenderSection("scripts", required: false)*@
+</body>
+</html>
+<!-- ***************************
+   ** MENU
+   ********************************-->
+<div id="dvMenuLatCont" style="">
+    <div id="dvDatosUsuario">
+        <img id="imgUsuario" src="~/Content/Imagenes/img-usuario.png" width="65">
+        <div id="dvNombreUsuario">Jorge Gutierrez</div>
+    </div>
+    <div id="dvMenuCont">
+         
+        <ul class="cssMenu">
+
+            <li>
+                <a href="#">Gestión de Reducción</a>
+                <ul style="display: none;">
+                    <li onclick="javascript: fn_Submit('Home/Generaciontxt');">
+                        <a href="#">Generacion</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Inicio</a>
+                <ul style="display: none;">
+                    <li onclick="javascript: fn_Submit('Home/Index');">
+                        <a href="#">Index</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Gestión de Reporte</a>
+                <ul style="display: none;">
+                    <li onclick="javascript: fn_Submit('Home/Reports');">
+                        <a href="#">Reporte</a>
+                    </li>
+                </ul>
+            </li>
+
+        </ul>
+
+    </div>
+    <div id="dvCredinkaPM">
+        @* <img src="~/Content/Imagenes/img-credinka-pm.png">*@
+    </div>
+        </div>
+
+        <script>
+            $(document).ready(function () { $("#dvTabs").tabs(); });
+        </script>
+        <link href="~/Content/css/popover.css" rel="stylesheet" />
+        <script src="~/Scripts/popover.js"></script>
+        <script>
+
+
+
+            var sNombreUsuario = fn_StrongString(fn_ObtenerUsuario());
+
+            $(document).ready(function () {
+                if ($.trim($("#hddMessage").val()) != "") {
+                    fn_util_alert("", $("#hddMessage").val(), "E");
+                }
+                $("#dvCerrar").on("click", function () {
+                    var nom_usu = fn_ObtenerUsuario();
+                    $('.dialog-text').html(nom_usu + ", ¿Está seguro que desea cerrar Operaciones Topaz?");
+
+                    $("#dialog-confirm").dialog({
+                        title: "Confirmación",
+                        resizable: false,
+                        height: "auto",
+                        width: 400,
+                        modal: true,
+                        draggable: false,
+                        closeOnEscape: false,
+                        buttons: {
+                            "SI": function (button) {
+                                $(this).dialog("close");
+                                fn_util_bloquearPantalla("Cerrando");
+                                $.ajax({
+                                    url: VG_RUTA_SERVIDOR + "CorresponsaliaBCP/CerrarSesion",
+                                    data: {},
+                                    cache: false,
+                                    type: "POST",
+                                    success: function (data) {
+                                        if (data.iResultado == 1) {
+                                            window.close();
+                                        }
+                                    },
+                                    error: function (reponse) {
+                                        fn_util_alert("", "Ocurrió un inconveniente al eliminar los datos de sesión.", "E");
+                                    }
+                                });
+
+                            },
+                            "NO": function () {
+                                $(this).dialog("close");
+                            }
+                        }
+
+                    });
+                });
+            });
+            function fn_StrongString(sPrimerNombre) {
+                return "<strong>" + sPrimerNombre + "</strong>";
+            }
+
+        </script>
+        @*<script src="~/Scripts/jqChosen/liquidmetal.js"></script>
+            <script src="~/Scripts/jqChosen/jquery.flexselect.js"></script>*@
+

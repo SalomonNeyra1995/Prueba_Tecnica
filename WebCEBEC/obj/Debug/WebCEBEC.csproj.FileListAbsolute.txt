@@ -1,0 +1,504 @@
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\WebCEBEC.dll.config
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\WebCEBEC.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\WebCEBEC.pdb
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\csc.exe
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\csc.exe.config
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\csc.rsp
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\csi.exe
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\csi.rsp
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\System.AppContext.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\vbc.exe
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\vbc.exe.config
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\vbc.rsp
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\VBCSCompiler.exe
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\Antlr3.Runtime.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\Newtonsoft.Json.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Net.Http.Formatting.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Helpers.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Http.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Http.WebHost.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Mvc.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Optimization.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Razor.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Razor.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\WebGrease.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Net.Http.Formatting.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Http.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Http.WebHost.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Helpers.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Mvc.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Optimization.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.Razor.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Razor.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\Newtonsoft.Json.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\Antlr3.Runtime.pdb
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.Http.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.Helpers.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.Mvc.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.Optimization.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.Razor.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.AssemblyReference.cache
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.CoreCompileInputs.cache
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.CopyComplete
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.dll
+C:\Users\cstsneyra\source\repos\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.pdb
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csc.exe
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebCEBEC.dll.config
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebCEBEC.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebCEBEC.pdb
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csc.exe.config
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csc.rsp
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csi.exe
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csi.rsp
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.AppContext.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\vbc.exe
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\vbc.exe.config
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\vbc.rsp
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\VBCSCompiler.exe
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Antlr3.Runtime.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Newtonsoft.Json.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Net.Http.Formatting.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Helpers.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.WebHost.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Mvc.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Optimization.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Razor.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Razor.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebGrease.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Net.Http.Formatting.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.WebHost.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Helpers.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Mvc.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Optimization.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Razor.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Razor.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Newtonsoft.Json.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Antlr3.Runtime.pdb
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Http.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Helpers.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Mvc.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Optimization.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Razor.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.CopyComplete
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.dll
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.pdb
+C:\Users\HP\Downloads\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebCEBEC.dll.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebCEBEC.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebCEBEC.pdb
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csc.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csc.exe.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csc.rsp
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csi.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\csi.rsp
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.AppContext.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\vbc.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\vbc.exe.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\vbc.rsp
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\VBCSCompiler.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Antlr3.Runtime.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Newtonsoft.Json.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Net.Http.Formatting.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Helpers.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.WebHost.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Mvc.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Optimization.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Razor.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Razor.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\WebGrease.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Net.Http.Formatting.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Http.WebHost.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Helpers.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Mvc.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Optimization.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.Razor.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\System.Web.WebPages.Razor.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Newtonsoft.Json.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Antlr3.Runtime.pdb
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Http.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Helpers.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Mvc.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Optimization.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.Razor.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.csproj.CopyComplete
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC\WebCEBEC\obj\Debug\WebCEBEC.pdb
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.pdb
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.pdb
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.rsp
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.rsp
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.AppContext.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.rsp
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebGrease.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.pdb
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Helpers.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Mvc.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Optimization.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Razor.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CopyComplete
+C:\Users\HP\Desktop\Proyectos\.Net\Locales\WebCEBEC (1)\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.AssemblyReference.cache
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll.config
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.pdb
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe.config
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.rsp
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.exe
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.rsp
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.AppContext.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Collections.Immutable.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Reflection.Metadata.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe.config
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.rsp
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe.config
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.Web.Infrastructure.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebGrease.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.pdb
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Net.Http.Formatting.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.WebHost.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Helpers.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Mvc.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Optimization.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Razor.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Deployment.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Razor.resources.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CoreCompileInputs.cache
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CopyComplete
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.dll
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.pdb
+D:\PropiedadSami\Estudio_sami\Repaso\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll.config
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.pdb
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe.config
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.rsp
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.exe
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.rsp
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.AppContext.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe.config
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.rsp
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebGrease.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.pdb
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Helpers.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Mvc.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Optimization.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Razor.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CopyComplete
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.dll
+C:\Users\HP\Downloads\WebCEBEC-Conexion directa SQL2\WebCEBEC-Conexion directa SQL\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.pdb
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll.config
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebCEBEC.pdb
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.exe.config
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csc.rsp
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.exe
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\csi.rsp
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.AppContext.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.exe.config
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\vbc.rsp
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\WebGrease.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Net.Http.Formatting.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Http.WebHost.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Helpers.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Mvc.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Optimization.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.Razor.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\System.Web.WebPages.Razor.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Newtonsoft.Json.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Antlr3.Runtime.pdb
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Net.Http.Formatting.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Http.WebHost.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Helpers.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Mvc.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Optimization.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.Razor.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.csproj.CopyComplete
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.dll
+C:\Users\HP\Desktop\Escritorio\au rksm\ProyectoAbogados\WebCEBEC-Conexion directa SQL\WebCEBEC\obj\Debug\WebCEBEC.pdb

@@ -1,0 +1,98 @@
+﻿
+.section {
+    /*display: none;*/
+    padding: 20px 0 0;
+    border-top: 1px solid #ddd;
+}
+
+.section-header {
+    margin-bottom: 20px;
+}
+
+    .section-header table {
+        width: 100%;
+    }
+
+.section-body table {
+    width: 100%;
+}
+
+.col-5 {
+    width: 5%;
+}
+
+.col-10 {
+    width: 10%;
+}
+
+.col-20 {
+    width: 20%;
+}
+
+.col-30 {
+    width: 30%;
+}
+
+.col-40 {
+    width: 40%;
+}
+
+.col-50 {
+    width: 50%;
+}
+
+.col-60 {
+    width: 60%;
+}
+
+.col-80 {
+    width: 80%;
+}
+
+.col-95 {
+    width: 95%;
+}
+
+.right {
+    text-align: right;
+}
+
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.body-cronograma table {
+    padding-left: 10px;
+}
+
+table {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-collapse: collapse;
+}
+
+thead {
+    border: dashed #CCC;
+    border-width: 1px 0;
+}
+
+.section-header .titulo {
+    font-weight: bold;
+}
+
+.container {
+    margin: auto;
+    width: 850px;
+}
+
+.tfooter {
+    font-weight: bold;
+}
+
+.exigible {
+    border-bottom: 2px solid black;
+}

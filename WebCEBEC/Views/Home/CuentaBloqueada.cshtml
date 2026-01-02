@@ -1,0 +1,196 @@
+﻿@{
+    ViewBag.Title = "CuentaBloqueada";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuenta Bloqueada</title>
+    <style>
+  
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+       
+        .navbar {
+            background-color: #D32F2F;
+            color: white;
+            padding: 5px 20px;
+            display: flex;
+            justify-content: flex-end;
+            height: 60px;
+            flex-shrink: 0;  
+        }
+
+        
+        .wrapper {
+            flex: 1 0 auto; 
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content {
+            padding: 20px 30px;
+            text-align: center;
+            width: 400px;
+            margin: 20px auto;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex-grow: 1;
+        }
+
+      
+        .footer-logos {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 15px;
+            background-color: #f0f0f0;
+            flex-shrink: 0;  
+        }
+
+      
+        .countdown {
+            font-size: 18px;
+            color: #D32F2F;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .footer-logo {
+            height: 40px;
+            width: auto;
+        }
+
+        .header-image {
+            display: block;
+            width: 60px;
+            height: auto;
+            margin: 0 auto 20px auto;
+        }
+
+        .support-icon {
+            width: 16px;
+            height: 16px;
+        }
+
+        .support-text {
+            color: #777;
+            font-size: 13px;
+        }
+
+        .login-btn {
+            background-color: #0a37dd;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 15px auto;
+            display: block;
+            width: 100%;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+
+            .login-btn:hover {
+                background-color: #092cb7;
+            }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="navbar">
+            <div class="logo">?</div>
+        </div>
+
+        <div class="content">
+            <img class="header-image" src="~/Content/Imagen/Cuenta Bloqueada.png" alt="Imagen de activación">
+
+            <h1>¡Cuenta Bloqueada</h1>
+            <h1>Temporalmente</h1>
+
+            <div class="countdown" id="tiempoRestante">
+                Tiempo restante: calculando...
+            </div>
+
+            <p>Por motivos de seguridad, tu cuenta ha sido bloqueada temporalmente POE 15 debido a múltiples intentos fallidos de inicio de sesión.</p>
+            <p>Por favor, intenta nuevamente más tarde.</p>
+
+            <hr>
+            <button class="login-btn" onclick="irARegistro2()">Iniciar sesión</button>
+        </div>
+    </div>
+
+ 
+    <div class="footer-logos">
+        <img class="footer-logo" src="~/Content/Imagen/Ministerio del peru.png" alt="Ministerio del Perú">
+        <img class="footer-logo" src="~/Content/Imagen/Planeamiento.png" alt="Planeamiento">
+    </div>
+
+    <script>
+        var VG_RUTA_SERVIDOR = '/';
+
+        function irARegistro2() {
+            window.location.href = VG_RUTA_SERVIDOR + 'Home/GestionUsuario';
+        }
+
+        // Función para calcular y mostrar el tiempo restante
+        function actualizarTiempoRestante(fechaDesbloqueo) {
+            const ahora = new Date();
+            const desbloqueo = new Date(fechaDesbloqueo);
+            const diferencia = desbloqueo - ahora;
+
+            if (diferencia <= 0) {
+                document.getElementById('tiempoRestante').textContent = "Tu cuenta ha sido desbloqueada. Puedes intentar iniciar sesión nuevamente.";
+                return;
+            }
+
+            // Calcular horas, minutos y segundos
+            const horas = Math.floor(diferencia / (1000 * 60 * 60));
+            const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+            const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
+
+            document.getElementById('tiempoRestante').textContent =
+                `Tiempo restante: ${horas}h ${minutos}m ${segundos}s`;
+        }
+
+       
+        document.addEventListener('DOMContentLoaded', function () {
+            
+            const tiempoDesbloqueo = sessionStorage.getItem('tiempoDesbloqueo');
+
+            if (tiempoDesbloqueo) {
+                
+                actualizarTiempoRestante(tiempoDesbloqueo);
+
+     
+                setInterval(function () {
+                    actualizarTiempoRestante(tiempoDesbloqueo);
+                }, 1000);
+            } else {
+                document.getElementById('tiempoRestante').textContent =
+                    "Tu cuenta está bloqueada. Contacta al soporte para más información.";
+            }
+        });
+    </script>
+</body>
+</html>
